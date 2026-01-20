@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>출석관리 프로그램</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>출석관리 프로그램</h1>
+    </header>
+
+    <main>
+        <section class="filter-section">
+            <div class="button-group">
+                <button id="btn-all" class="filter-btn active">전체</button>
+                <button id="btn-attend" class="filter-btn">출석</button>
+                <button id="btn-absent" class="filter-btn">결석</button>
+                <button id="btn-late" class="filter-btn">지각</button>
+            </div>
+        </section>
+
+        <section class="student-section">
+            <div id="student-count" class="count"></div>
+            <div id="student-list" class="student-list"></div>
+        </section>
+    </main>
+
+    <script src="server-data.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,143 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans KR', sans-serif;
+    background-color: white;
+    color: #191f28;
+    line-height: 1.5;
+}
+
+header {
+    background-color: white;
+    padding: 3rem 0 2rem 0;
+    text-align: center;
+    border-bottom: 1px solid #e5e8eb;
+}
+
+header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #191f28;
+    letter-spacing: -0.02em;
+}
+
+main {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 3rem 1.5rem;
+}
+
+section {
+    background-color: white;
+    margin-bottom: 2rem;
+}
+
+.filter-section {
+    margin-bottom: 3rem;
+}
+
+.button-group {
+    display: flex;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.filter-btn {
+    padding: 0.625rem 1.25rem;
+    border: 1px solid #e5e8eb;
+    background-color: white;
+    color: #4e5968;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 500;
+    font-size: 0.9375rem;
+    letter-spacing: -0.01em;
+}
+
+.filter-btn:hover {
+    background-color: #f2f4f6;
+}
+
+.filter-btn.active {
+    background-color: #3182f6;
+    color: white;
+    border-color: #3182f6;
+}
+
+.count {
+    margin-bottom: 1.5rem;
+    font-weight: 500;
+    color: #4e5968;
+    font-size: 0.9375rem;
+    letter-spacing: -0.01em;
+}
+
+.student-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1rem;
+}
+
+.student-card {
+    border: 1px solid #e5e8eb;
+    border-radius: 12px;
+    padding: 1.5rem;
+    background-color: white;
+    cursor: pointer;
+}
+
+.student-card:hover {
+    border-color: #d1d9e0;
+}
+
+.student-id {
+    font-size: 0.8125rem;
+    color: #8b95a1;
+    margin-bottom: 0.75rem;
+    font-weight: 400;
+    letter-spacing: -0.01em;
+}
+
+.student-name {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #191f28;
+    margin-bottom: 0.5rem;
+    letter-spacing: -0.02em;
+}
+
+.student-class {
+    color: #4e5968;
+    margin-bottom: 1rem;
+    font-size: 0.9375rem;
+    font-weight: 400;
+}
+
+.student-status {
+    display: inline-block;
+    padding: 0.375rem 0.75rem;
+    border-radius: 6px;
+    font-weight: 500;
+    font-size: 0.875rem;
+    letter-spacing: -0.01em;
+}
+
+.status-출석 {
+    background-color: #fff8e1;
+    color: #f57c00;
+}
+
+.status-결석 {
+    background-color: #f2f4f6;
+    color: #8b95a1;
+}
+
+.status-지각 {
+    background-color: #e8f0fe;
+    color: #3182f6;
+}
